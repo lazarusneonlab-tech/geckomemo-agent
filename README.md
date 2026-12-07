@@ -9,6 +9,19 @@ It runs as both an interactive **Web Agent Console** (Vite + React + TypeScript 
 
 ---
 
+## Screenshots
+
+### 1. Autonomous 5-Step Agent Execution Trace & Verdict
+![GeckoMemo Autonomous 5-Step Agent Execution Trace](docs/screenshots/geckomemo-trace.png)
+
+### 2. "Why Did It Move?" — 48h OHLCV Anomaly Tape & Catalyst Forensics
+![GeckoMemo 48h OHLCV Catalysts and Breakdown](docs/screenshots/geckomemo-catalysts-memo.png)
+
+### 3. Grounded Due-Diligence Memo, Solana On-Chain Audit & Evidence Inspector
+![GeckoMemo Grounded Cited Memo and On-Chain Audit](docs/screenshots/geckomemo-onchain-evidence.png)
+
+---
+
 ## Autonomous 5-Step Agent Pipeline
 
 1. **Resolve Solana Mint** — Accepts either a raw Base58 Solana mint address or a ticker/symbol (resolved via GeckoTerminal Solana pool search, weighted by real 24h trading volume to avoid illiquid spoof pools).
