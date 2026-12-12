@@ -5,6 +5,7 @@
 It runs as both an interactive **Web Agent Console** (Vite + React + TypeScript + Tailwind CSS) and a **zero-dependency Node CLI agent** (`npm run agent -- <solana-mint-or-symbol>`) sharing the exact same 5-step autonomous research pipeline. Every single number, catalyst, and risk claim in the synthesized memo carries a clickable inline citation badge (`[Solana Slot #...]`, `[GeckoTerminal Pool]`, `[GeckoTerminal 48h OHLCV]`, `[Coingecko Market]`) backed by raw fetched JSON evidence and UTC timestamps — zero hallucinated figures.
 
 - **Live Web Console:** https://lazarusneonlab-tech.github.io/geckomemo-agent/
+- **Demo Video (1:23):** https://youtu.be/uq3aUbiFTAg
 - **Data Attribution:** Powered by [CoinGecko API](https://www.coingecko.com/en/api) & [GeckoTerminal](https://www.geckoterminal.com)
 
 ---
